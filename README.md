@@ -47,6 +47,7 @@ appsiguniv/
 ├── data.php             # Halaman Kelola Data (CRUD)
 ├── panduan.php          # Halaman Panduan Penggunaan
 └── README.md            # Dokumentasi Project
+```
 1. 🚀 Cara Instalasi (Localhost)
 Ikuti langkah-langkah berikut untuk menjalankan project ini di komputer Anda:
 Clone Repository
