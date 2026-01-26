@@ -71,9 +71,11 @@ CREATE TABLE `tb_univ` (
 );
 
 3. Konfigurasi Koneksi Buka file conn.php dan sesuaikan kredensial database Anda:
-```$conn = mysqli_connect("localhost", "root", "", "db_sig");```
+```bash
+$conn = mysqli_connect("localhost", "root", "", "db_sig");
+```
 
-4. Jalankan Project
+5. Jalankan Project
 * Pindahkan folder project ke htdocs (jika menggunakan XAMPP).
 * Buka browser dan akses: http://localhost/appsiguniv
 
@@ -88,5 +90,3 @@ Kontribusi sangat diterima! Jika Anda ingin menambahkan fitur baru atau memperba
 📄 Lisensi
 Project ini bersifat Open Source. Silakan gunakan dan modifikasi sesuai kebutuhan pembelajaran.
 <div align="center"> <small>Created by <a href="https://www.google.com/search?q=https://github.com/fahriyanalfhan"></a></small> </div>
-
-<div align="center"> <small>Created with ❤️ by <a href="https://www.google.com/search?q=https://github.com/fahriyanalfhan">Fahriyan Alfhan</a></small> </div>
