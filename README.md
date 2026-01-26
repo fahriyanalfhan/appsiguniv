@@ -59,7 +59,7 @@ git clone [https://github.com/fahriyanalfhan/appsiguniv.git](https://github.com/
 * Buka phpMyAdmin (http://localhost/phpmyadmin).
 * Buat database baru dengan nama db_sig (atau sesuaikan dengan conn.php).
 * Import file SQL berikut atau jalankan query ini:
-SQL
+```SQL
 CREATE TABLE `tb_univ` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `nama` varchar(255) NOT NULL,
@@ -69,7 +69,7 @@ CREATE TABLE `tb_univ` (
   `longtitude` varchar(100) NOT NULL,
   PRIMARY KEY (`id`)
 );
-
+```
 3. Konfigurasi Koneksi Buka file conn.php dan sesuaikan kredensial database Anda:
 ```bash
 $conn = mysqli_connect("localhost", "root", "", "db_sig");
