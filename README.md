@@ -52,7 +52,7 @@ appsiguniv/
 Ikuti langkah-langkah berikut untuk menjalankan project ini di komputer Anda:
 Clone Repository
 
-```PHP
+```bash
 git clone [https://github.com/fahriyanalfhan/appsiguniv.git](https://github.com/fahriyanalfhan/appsiguniv.git)
 ```
 2. Siapkan Database
@@ -71,7 +71,7 @@ CREATE TABLE `tb_univ` (
 );
 ```
 3. Konfigurasi Koneksi Buka file conn.php dan sesuaikan kredensial database Anda:
-```bash
+```PHP
 $conn = mysqli_connect("localhost", "root", "", "db_sig");
 ```
 
