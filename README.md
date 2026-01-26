@@ -52,9 +52,9 @@ appsiguniv/
 Ikuti langkah-langkah berikut untuk menjalankan project ini di komputer Anda:
 Clone Repository
 
-Bash
+```bash
 git clone [https://github.com/fahriyanalfhan/appsiguniv.git](https://github.com/fahriyanalfhan/appsiguniv.git)
-
+```
 2. Siapkan Database
 * Buka phpMyAdmin (http://localhost/phpmyadmin).
 * Buat database baru dengan nama db_sig (atau sesuaikan dengan conn.php).
@@ -71,8 +71,7 @@ CREATE TABLE `tb_univ` (
 );
 
 3. Konfigurasi Koneksi Buka file conn.php dan sesuaikan kredensial database Anda:
-PHP
-$conn = mysqli_connect("localhost", "root", "", "db_sig");
+```$conn = mysqli_connect("localhost", "root", "", "db_sig");```
 
 4. Jalankan Project
 * Pindahkan folder project ke htdocs (jika menggunakan XAMPP).
@@ -88,6 +87,6 @@ Kontribusi sangat diterima! Jika Anda ingin menambahkan fitur baru atau memperba
 
 📄 Lisensi
 Project ini bersifat Open Source. Silakan gunakan dan modifikasi sesuai kebutuhan pembelajaran.
-<div align="center"> <small>Created by <a href="https://www.google.com/search?q=https://github.com/fahriyanalfhan">Fahriyan Alfhan B</a></small> </div>
+<div align="center"> <small>Created by <a href="https://www.google.com/search?q=https://github.com/fahriyanalfhan"></a></small> </div>
 
 <div align="center"> <small>Created with ❤️ by <a href="https://www.google.com/search?q=https://github.com/fahriyanalfhan">Fahriyan Alfhan</a></small> </div>
