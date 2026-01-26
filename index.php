@@ -1,19 +1,19 @@
 <?php
     require 'conn.php';
 
-    // --- LOGIC SEARCH & DATA ---
+    // query tampilin data
     $query_text = "SELECT * FROM tb_univ";
 
-    // Cek apakah ada pencarian
+    // cek apakah ada pencarian
     if(isset($_GET['cari']) && $_GET['cari'] != ''){
         $cari = $_GET['cari'];
-        // Filter berdasarkan Nama atau Alamat
+        // filter berdasarkan Nama atau Alamat
         $query_text .= " WHERE nama LIKE '%$cari%' OR alamat LIKE '%$cari%'";
     }
 
     $result = mysqli_query($conn, $query_text);
     
-    // Hitung data untuk widget stats
+    // hitung data untuk widget stats
     $total_univ = mysqli_num_rows($result);
 
     $data = [];
