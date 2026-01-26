@@ -53,7 +53,7 @@ Ikuti langkah-langkah berikut untuk menjalankan project ini di komputer Anda:
 Clone Repository
 
 ```bash
-git clone [https://github.com/fahriyanalfhan/appsiguniv.git](https://github.com/fahriyanalfhan/appsiguniv.git)
+git clone https://github.com/fahriyanalfhan/appsiguniv.git
 ```
 2. Siapkan Database
 * Buka phpMyAdmin (http://localhost/phpmyadmin).
@@ -89,4 +89,4 @@ Kontribusi sangat diterima! Jika Anda ingin menambahkan fitur baru atau memperba
 
 📄 Lisensi
 Project ini bersifat Open Source. Silakan gunakan dan modifikasi sesuai kebutuhan pembelajaran.
-<div align="center"> <small>Created by <a href="https://www.google.com/search?q=https://github.com/fahriyanalfhan">Fahriyan Alfhan Batubara</a></small> </div>
+<div align="center"> <small>Created by <a href="https://github.com/fahriyanalfhan">Fahriyan Alfhan Batubara</a></small> </div>
